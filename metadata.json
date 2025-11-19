@@ -1,0 +1,8 @@
+{
+  "name": "Egg-coturnix",
+  "description": "Aplicación inteligente para el seguimiento de producción avícola con análisis y captura de datos mediante IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
